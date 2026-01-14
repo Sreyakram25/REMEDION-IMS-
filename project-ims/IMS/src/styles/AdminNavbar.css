@@ -1,0 +1,69 @@
+/* Admin Navigation Bar */
+.custom-navbar {
+    background-color: #0a192f; /* Match main navbar color */
+    padding: 15px 0;
+    display: flex;
+    align-items: center;
+    width: 100%;
+  }
+  
+  /* Flexbox for Alignment */
+  .custom-navbar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+    margin: 0 auto;
+  }
+  
+  /* Logo Styling */
+  .custom-navbar .navbar-brand {
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  
+  .custom-navbar .logo-img {
+    width: 80px; /* Ensure it matches the main navbar */
+    height: 80px;
+    margin-right: 15px;
+  }
+  
+  /* Navigation Links */
+  .custom-navbar .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+  }
+  
+  .custom-navbar .nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    transition: color 0.3s ease-in-out;
+  }
+  
+  .custom-navbar .nav-links a:hover {
+    color: #ddd; /* Slightly lighter text on hover */
+  }
+  
+  /* Logout Button */
+  .custom-navbar .logout-btn {
+    background-color: #007bff;
+    padding: 10px 15px;
+    border-radius: 5px;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+  }
+  
+  .custom-navbar .logout-btn:hover {
+    background-color: #0056b3;
+  }
+  

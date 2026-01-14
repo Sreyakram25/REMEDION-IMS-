@@ -1,0 +1,59 @@
+/* Container for the sign-up page */
+.sign-page-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #ffffff; /* Keep the area outside the sign-up box white */
+}
+
+/* Card styling for the sign-up box */
+.sign-card {
+    width: 400px;
+    background-color: #AFC1D0; /* New background color */
+    color: #0B1320; /* New text color */
+    border-radius: 8px; /* Rounded corners */
+    padding: 20px;
+}
+
+/* Label styling */
+.sign-card .form-label {
+    color: #0B1320; /* Label text color */
+}
+
+/* Input field styling */
+.sign-card .form-control {
+    background-color: #ffffff; /* Input fields remain white */
+    color: #0B1320; /* Input field text color */
+    border: 1px solid #0B1320; /* Border color matching the new theme */
+}
+
+.sign-card .form-control:focus {
+    border-color: #0B1320;
+    box-shadow: 0 0 5px rgba(11, 19, 32, 0.5); /* Subtle glow effect */
+}
+
+/* Button styling */
+.sign-card .btn-primary {
+    background-color: #0B1320; /* Button background color */
+    color: #AFC1D0; /* Button text color */
+    border: none;
+    font-weight: bold;
+}
+
+.sign-card .btn-primary:hover {
+    background-color: #ffffff; /* Hover background */
+    color: #0B1320; /* Hover text color */
+    border: 1px solid #0B1320; /* Add border on hover */
+}
+
+/* Link styling (if added in the future) */
+.sign-card a {
+    color: #0B1320; /* Link color */
+}
+
+.sign-card a:hover {
+    color: #ffffff; /* Hover link color */
+    text-decoration: underline; /* Optional underline on hover */
+}
+

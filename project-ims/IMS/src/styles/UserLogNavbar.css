@@ -1,0 +1,35 @@
+.custom-navbar {
+    background-color: #001f3f; /* Navy Blue */
+    padding: 15px 20px;
+  }
+  
+  .navbar-brand {
+    font-weight: bold;
+  }
+  
+  .navbar-nav .nav-link {
+    color: white !important;
+    font-size: 1.2rem;
+    margin-right: 15px;
+    transition: color 0.3s ease-in-out;
+  }
+  
+  .navbar-nav .nav-link:hover {
+    color: #ffcc00 !important; /* Yellow */
+  }
+  
+  .logout-btn {
+    background-color: #ff4444;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+  }
+  
+  .logout-btn:hover {
+    background-color: #cc0000;
+  }
+  

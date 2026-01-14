@@ -1,0 +1,51 @@
+/* Container for both columns */
+.home-page-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Image column */
+.image-column {
+  width: 50%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Text column */
+.text-column {
+  width: 50%;
+  padding: 20px;
+  text-align: center;
+}
+
+.text-column h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #0B1320 /* Updated color for heading */
+}
+
+.text-column p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #1C3F60; /* Updated color for description */
+}
+
+/* Style for the Start Now button */
+.text-column .btn {
+  padding: 12px 24px;
+  font-size: 1.2rem;
+  background-color: #1C3F60;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.text-column .btn:hover {
+  background-color: #0B1320;
+}
+

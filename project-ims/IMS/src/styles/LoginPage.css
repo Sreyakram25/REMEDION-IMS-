@@ -1,0 +1,60 @@
+/* Container for the login page */
+.login-page-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #ffffff; /* Keep the area outside the login box white */
+}
+
+/* Card styling for the login box */
+.login-card {
+    width: 400px;
+    height: 400px;
+    background-color: #AFC1D0; /* New background color */
+    color: #0B1320; /* New text color */
+    border-radius: 8px; /* Rounded corners */
+    padding: 20px;
+}
+
+/* Label styling */
+.login-card .form-label {
+    color: #0B1320; /* Label text color */
+}
+
+/* Input field styling */
+.login-card .form-control {
+    background-color: #ffffff; /* Input fields remain white */
+    color: #0B1320; /* Input field text color */
+    border: 1px solid #0B1320; /* Border color matching the new theme */
+}
+
+.login-card .form-control:focus {
+    border-color: #0B1320;
+    box-shadow: 0 0 5px rgba(11, 19, 32, 0.5); /* Subtle glow effect */
+}
+
+/* Button styling */
+.login-card .btn-primary {
+    background-color: #0B1320; /* Button background color */
+    color: #AFC1D0; /* Button text color */
+    border: none;
+    font-weight: bold;
+}
+
+.login-card .btn-primary:hover {
+    background-color: #ffffff; /* Hover background */
+    color: #0B1320; /* Hover text color */
+    border: 1px solid #0B1320; /* Add border on hover */
+}
+
+/* Link styling */
+.login-card a {
+    color: #0B1320; /* Link color */
+}
+
+.login-card a:hover {
+    color: #ffffff; /* Hover link color */
+    text-decoration: underline; /* Optional underline on hover */
+}
+

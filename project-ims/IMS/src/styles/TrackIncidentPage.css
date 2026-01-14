@@ -1,0 +1,66 @@
+.track-incident-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .track-heading {
+    color: #001f54;
+    margin-bottom: 20px;
+  }
+  
+  .incident-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .incident-status-card {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.1);
+    text-align: left;
+  }
+  
+  .incident-status-card h5 {
+    color: #001f54;
+  }
+  
+  .status {
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+  }
+  
+  .status.resolved {
+    color: green;
+  }
+  
+  .status.investigating {
+    color: orange;
+  }
+  
+  .status.in-progress {
+    color: blue;
+  }
+  
+  .back-btn {
+    margin-top: 20px;
+    background: #001f54;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  .back-btn:hover {
+    background: #003366;
+  }
+  

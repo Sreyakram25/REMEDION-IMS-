@@ -1,0 +1,110 @@
+.incident-page-container {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    padding-top: 20px;
+}
+
+.incident-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+}
+
+.incident-header h2 {
+    color: #001f54;
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+.logout-btn {
+    background-color: #ffffff;
+    color: #001f54;
+    border: 1px solid #001f54;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background-color: #001f54;
+    color: white;
+}
+
+/* Container to ensure proper alignment of all cards */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly; /* Distributes space evenly */
+    gap: 20px; /* Space between cards */
+}
+.incident-btn-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Adjust space between buttons */
+}
+
+/* Incident Card - Equal size for all cards */
+.incident-card {
+    background-color: #ffffff;
+    border: 1px solid #001f54;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+    width: 280px; /* Keep the width fixed */
+    min-height: 355px; /* Set a minimum height instead of fixed height */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Ensures hover effect is smooth */
+.incident-card:hover {
+    transform: scale(1.02);
+}
+
+.incident-card h5 {
+    color: #001f54;
+    font-weight: bold;
+}
+
+.incident-description {
+    color: #555;
+    flex-grow: 1;
+    overflow: visible; /* Ensure full visibility */
+    text-overflow: unset; /* Remove text truncation */
+    white-space: normal; /* Allow wrapping */
+    word-wrap: break-word; /* Break long words properly */
+}
+
+/* Ensures the button is always at the bottom */
+.incident-btn {
+    background-color: #001f54;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-align: center;
+    margin-top: auto; /* Pushes the button to the bottom */
+}
+
+.incident-btn:hover {
+    background-color: #00337c;
+}
+.incident-heading {
+    text-align: center; /* Center the text */
+    font-size: 2rem;
+    font-weight: bold;
+    color: #001f54;
+    margin-bottom: 20px;
+    width: 100%; /* Ensure full width */
+    display: block; /* Ensures it behaves as a block element */
+}
+
